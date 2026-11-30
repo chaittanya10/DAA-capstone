@@ -1,0 +1,21 @@
+{
+  "name": "Riverside morning run",
+  "depot": "DEPOT",
+  "capacity_kg": 15,
+  "parcels": [
+    {"id":"PKG-101","delivery_point":"A","weight_kg":5,"priority":9,"deadline_hour":11},
+    {"id":"PKG-102","delivery_point":"B","weight_kg":4,"priority":7,"deadline_hour":10},
+    {"id":"PKG-103","delivery_point":"C","weight_kg":8,"priority":10,"deadline_hour":12},
+    {"id":"PKG-104","delivery_point":"D","weight_kg":3,"priority":5,"deadline_hour":9},
+    {"id":"PKG-105","delivery_point":"E","weight_kg":6,"priority":8,"deadline_hour":13},
+    {"id":"PKG-106","delivery_point":"B","weight_kg":2,"priority":4,"deadline_hour":10},
+    {"id":"PKG-107","delivery_point":"F","weight_kg":7,"priority":6,"deadline_hour":14},
+    {"id":"PKG-108","delivery_point":"C","weight_kg":4,"priority":7,"deadline_hour":11}
+  ],
+  "graph": {
+    "DEPOT":{"A":4,"B":7,"D":6}, "A":{"DEPOT":4,"B":2,"C":5,"D":3},
+    "B":{"DEPOT":7,"A":2,"C":2,"E":6}, "C":{"A":5,"B":2,"D":4,"E":3,"F":7},
+    "D":{"DEPOT":6,"A":3,"C":4,"E":5}, "E":{"B":6,"C":3,"D":5,"F":2},
+    "F":{"C":7,"E":2,"DEPOT":9}
+  }
+}
