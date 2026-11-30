@@ -12,7 +12,8 @@ A Python 3 educational prototype that combines the algorithms from the assignmen
 
 The image below shows the program's sample output, including the parcel selection, delivery route, and step timings.
 
-![Courier planner sample run](sample_run_screenshot.svg)
+![Courier planner sample run](<img width="1080" height="957" alt="image" src="https://github.com/user-attachments/assets/3c6027c6-4f6e-45b4-be54-32e695960f78" />
+)
 
 ## Run it
 
